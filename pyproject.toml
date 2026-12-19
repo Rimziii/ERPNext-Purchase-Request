@@ -1,0 +1,24 @@
+[project]
+name = "purchase_approval"
+authors = [
+    { name = "Akanksha Dubey", email = "dubeyakanksha581@gmail.com"}
+]
+description = "Purchase request approval app built on the Frappe Framework and ERPNext"
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    # "frappe~=15.0.0" # Installed and managed by bench.
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "tab"
